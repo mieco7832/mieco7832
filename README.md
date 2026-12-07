@@ -2,7 +2,7 @@
 
 Desarrollador de software con experiencia conectando frameworks modernos y sistemas empresariales IBM i.
 
-## 🛠️ Tecnologías y Herramientas
+## Tecnologías y Herramientas
 
 **Backend e Integración**
 
@@ -24,11 +24,11 @@ Desarrollador de software con experiencia conectando frameworks modernos y siste
 ![DB2](https://img.shields.io/badge/IBM%20DB2-Empresarial-darkred?style=for-the-badge)
 ![PLSQL](https://img.shields.io/badge/PL/SQL-Base%20de%20Datos-lightgrey?style=for-the-badge)
 
-## 📌 Actualmente
+## Actualmente
 
-- 🌱 Aprendiendo **Python**
-- 💞️ Buscando colaborar en proyectos de **Java** e **IBM i (RPGLE/SQLRPGLE)**.
+- Aprendiendo **Python**
+- Buscando colaborar en proyectos de **Java** e **IBM i (RPGLE/SQLRPGLE)**.
 
-## 📫 Contacto
+## Contacto
 
-✉️ mune.castillo32@gmail.com
+manuel.escobar3278@gmail.com
